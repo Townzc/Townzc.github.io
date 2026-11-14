@@ -7,11 +7,12 @@ A lightweight academic homepage built with HTML, CSS, and vanilla JavaScript and
 ```text
 .
 ├── index.html                     # homepage content
-├── style.css                     # shared visual system and responsive layout
+├── style-20261113.css             # current homepage styles and responsive layout
+├── style-20260827.css             # existing blog styles
 ├── script.js                     # navigation, theme, and blog index rendering
 ├── assets/
 │   ├── docs/Zhice_Tang_cv.pdf    # current CV
-│   └── images/profile.jpg        # profile photo
+│   └── images/profile-20261113.jpg # current profile photo
 ├── data/posts.json               # blog index
 └── blog/
     ├── index.html                # blog landing page

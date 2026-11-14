@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Zhice Tang is an undergraduate AI researcher at Chongqing University and a Fall 2026 exchange student at UC Berkeley, working with Prof. Chenyu You at Stony Brook University on scalable EEG foundation models.">
+  <meta name="description" content="Zhice Tang is an AI undergraduate at Chongqing University and a visiting student at UC Berkeley, working on LLM reasoning and post-training, computer vision, and EEG foundation models.">
   <meta name="author" content="Zhice Tang">
   <meta property="og:title" content="Zhice Tang">
-  <meta property="og:description" content="Research, projects, and notes from Zhice Tang.">
+  <meta property="og:description" content="LLM reasoning and post-training, computer vision, and EEG foundation models. Research and projects by Zhice Tang.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://townzc.github.io/">
   <title>Zhice Tang</title>
-  <link rel="stylesheet" href="style-20260827.css">
+  <link rel="stylesheet" href="style-20261113.css">
   <script>
     const savedTheme = localStorage.getItem("theme");
     const preferredTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
@@ -23,7 +23,7 @@
       "name": "Zhice Tang",
       "alternateName": "唐执策",
       "url": "https://townzc.github.io/",
-      "email": "mailto:townzc1@gmail.com",
+      "email": "mailto:tangzhice@berkeley.edu",
       "jobTitle": "Undergraduate AI Researcher",
       "affiliation": [
         {"@type": "CollegeOrUniversity", "name": "Chongqing University"},
@@ -48,7 +48,7 @@
         <a href="#research">Research</a>
         <a href="#projects">Projects</a>
         <a href="blog/">Blog</a>
-        <a href="assets/docs/Zhice_Tang_cv.pdf" target="_blank" rel="noopener">CV</a>
+        <a href="assets/docs/Zhice_Tang_cv.pdf?v=20261113" target="_blank" rel="noopener">CV</a>
         <button class="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme">
           <span class="theme-icon" aria-hidden="true"></span>
         </button>
@@ -59,34 +59,41 @@
   <main class="container" id="main-content">
     <section class="intro" id="top" aria-labelledby="intro-title">
       <figure class="profile">
-        <img src="assets/images/profile-20260826-v2.jpg" alt="Portrait of Zhice Tang" width="800" height="800">
+        <img src="assets/images/profile-20261113.jpg" alt="Portrait of Zhice Tang outdoors on a tree-lined road" width="4284" height="5712" fetchpriority="high">
       </figure>
 
       <div class="intro-copy">
-        <p class="role">Undergraduate Student @ Chongqing University · Exchange Student @ UC Berkeley</p>
+        <p class="role">AI Undergraduate @ Chongqing University · Visiting Student @ UC Berkeley</p>
         <h1 id="intro-title">Zhice Tang</h1>
 
         <p>
           Hi, I am Zhice Tang (唐执策). I am an undergraduate student in Artificial Intelligence at
           <a href="https://english.cqu.edu.cn/" target="_blank" rel="noopener">Chongqing University</a>
-          and a Fall 2026 exchange student at the
-          <a href="https://www.berkeley.edu/" target="_blank" rel="noopener">University of California, Berkeley</a>.
+          (expected graduation: June 2027) and a Fall 2026 visiting student at the
+          <a href="https://www.berkeley.edu/" target="_blank" rel="noopener">University of California, Berkeley</a>
+          through the Berkeley Global Access program.
         </p>
         <p>
-          I am currently conducting research with
+          At Berkeley, I study LLM reasoning and post-training through a CS 294-288 course project
+          advised by Prof. Sewon Min, investigating how problem coverage and solution diversity
+          affect supervised fine-tuning under matched training budgets.
+        </p>
+        <p>
+          I also collaborate remotely with
           <a href="https://chenyuyou.me/index.html" target="_blank" rel="noopener">Prof. Chenyu You</a>
           at <a href="https://www.stonybrook.edu/" target="_blank" rel="noopener">Stony Brook University</a>,
-          focusing on scalable EEG foundation models across heterogeneous datasets.
+          on EEG foundation models and harmonized pipelines for heterogeneous EEG/fMRI datasets.
         </p>
         <p>
-          My research interests lie in computer vision, multimodal learning, image and video generation,
-          and foundation models for visual and biomedical signals.
+          My research interests include LLM reasoning and post-training, multimodal learning,
+          computer vision, and foundation models for biomedical signals.
         </p>
 
         <div class="contact-links" aria-label="Contact and profile links">
-          <a href="mailto:townzc1@gmail.com">Email</a>
+          <a href="mailto:tangzhice@berkeley.edu">Berkeley Email</a>
+          <a href="mailto:townzc1@gmail.com">Gmail</a>
           <a href="https://github.com/Townzc" target="_blank" rel="noopener">GitHub</a>
-          <a href="assets/docs/Zhice_Tang_cv.pdf" target="_blank" rel="noopener">CV</a>
+          <a href="assets/docs/Zhice_Tang_cv.pdf?v=20261113" target="_blank" rel="noopener">CV</a>
         </div>
       </div>
     </section>
@@ -94,9 +101,9 @@
     <section class="section" aria-labelledby="interests-title">
       <h2 id="interests-title">Research Interests</h2>
       <ul class="interest-list">
+        <li>LLM Reasoning &amp; Post-Training</li>
+        <li>Multimodal Learning</li>
         <li>Computer Vision</li>
-        <li>Multimodal Large Language Models</li>
-        <li>Image &amp; Video Generation</li>
         <li>Foundation Models for Biomedical Signals</li>
       </ul>
     </section>
@@ -106,46 +113,59 @@
         <h2 id="news-title">News</h2>
       </div>
       <div class="news-list">
-        <p><time datetime="2026-08">Aug 2026</time><span>GASP-SAM was accepted at ICONIP 2026.</span></p>
+        <p><time datetime="2026-11">Nov 2026</time><span>Our image matting manuscript, <em>Weakly Supervised Automatic Image Matting via Affinity-Guided Filtering</em>, is submitted to CVPR 2027.</span></p>
+        <p><time datetime="2026-11">Nov 2026</time><span>Our manuscript <em>One-Step Latent-free EEG Generation with Mean-Field Flow</em> is under review at ICLR 2027.</span></p>
+        <p><time datetime="2026-08">Aug 2026</time><span>GASP-SAM was accepted at ICONIP 2026 as an oral presentation.</span></p>
         <p><time datetime="2026-08">Aug 2026</time><span>Started my Fall exchange at UC Berkeley with the Berkeley Global Access Scholarship.</span></p>
-        <p><time datetime="2026-07">Jul 2026</time><span>Our alpha-label-free image matting work is under review at AAAI.</span></p>
         <p><time datetime="2026-06">Jun 2026</time><span>Started working with Prof. Chenyu You at Stony Brook University on scalable EEG foundation models.</span></p>
       </div>
     </section>
 
     <section class="section" id="research" aria-labelledby="research-title">
       <div class="section-heading">
-        <h2 id="research-title">Selected Research</h2>
-        <p>Work on efficient supervision and parameter-efficient adaptation for visual understanding.</p>
+        <h2 id="research-title">Publications &amp; Manuscripts</h2>
+        <p>Work in computer vision and biomedical generative modeling.</p>
       </div>
 
       <div class="work-list">
         <article class="work-item">
-          <div class="work-meta"><span>2026</span><span class="status">Under Review · AAAI</span></div>
+          <div class="work-meta"><span>2027</span><span class="status">Submitted · CVPR 2027</span></div>
           <div class="work-content">
-            <h3>Affinity-Guided Filtering for Image Matting without Alpha Labels</h3>
+            <h3>Weakly Supervised Automatic Image Matting via Affinity-Guided Filtering</h3>
+            <p class="work-authors">Yi Wang, Tao Huang, <strong>Zhice Tang</strong>, Qianying Zhang, Dong Li, and Xiaohong Zhang</p>
             <p class="work-role">Research Collaborator</p>
             <p>
-              An alpha-label-free semi-supervised matting framework that refines model predictions with an
-              Affinity-Guided Filtering Function and reuses them as pseudo-labels. The approach recovers fine
-              transition details on AM-2K, P3M-10K, and LIDC without additional inference-time computation.
+              An alpha-label-free matting framework that learns continuous alpha mattes from coarse trimaps
+              through color-affinity-weighted pseudo-label refinement. Evaluated fine-detail recovery on
+              AM-2K, P3M-10K, and LIDC without additional inference-time computation.
             </p>
           </div>
         </article>
 
         <article class="work-item">
-          <div class="work-meta"><span>2026</span><span class="status accepted">Accepted · ICONIP 2026</span></div>
+          <div class="work-meta"><span>2026</span><span class="status accepted">Accepted · ICONIP 2026 · Oral</span></div>
           <div class="work-content">
             <h3>GASP-SAM: Lightweight Geometry-Aware Semantic Prompting for Abdominal Organ Segmentation</h3>
+            <p class="work-authors"><strong>Zhice Tang</strong>, Tao Huang, Xiaohong Zhang, and Yi Wang</p>
             <p class="work-role">
-              Project Leader · ISSE Lab, Chongqing University · Advised by
+              Project Leader · Chongqing University · Advised by
               <a href="https://www.cse.cqu.edu.cn/info/2165/8498.htm" target="_blank" rel="noopener">Prof. Xiaohong Zhang</a>
             </p>
             <p>
               A parameter-efficient SAM ViT-B adaptation combining LoRA, BioMedCLIP semantic prompting,
               geometry-guided residual fusion, and local boundary refinement. It achieved 90.86% mean Dice on
-              FLARE22 and 87.82% on Synapse with 8.10M trainable parameters.
+              FLARE22 with 8.10M trainable parameters; the 0.72M-parameter refiner added 2.80 percentage points in ablation.
             </p>
+          </div>
+        </article>
+
+        <article class="work-item">
+          <div class="work-meta"><span>2027</span><span class="status">Under Review · ICLR 2027</span></div>
+          <div class="work-content">
+            <h3>One-Step Latent-free EEG Generation with Mean-Field Flow</h3>
+            <p class="work-authors">Yifan Wang, Yijia Ma, Yiwei Xu, <strong>Zhice Tang</strong>, Wen Li, and Chenyu You</p>
+            <p class="work-role">Co-author</p>
+            <p>A manuscript on one-step, latent-free EEG generation using mean-field flow.</p>
           </div>
         </article>
       </div>
@@ -153,32 +173,48 @@
 
     <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="section-heading">
-        <h2 id="projects-title">Projects</h2>
+        <h2 id="projects-title">Research Experience &amp; Projects</h2>
       </div>
 
       <div class="work-list">
         <article class="work-item">
-          <div class="work-meta"><span>2026–Now</span><span class="status ongoing">Ongoing</span></div>
+          <div class="work-meta"><span>Aug 2026–Present</span><span class="status ongoing">Course Project</span></div>
           <div class="work-content">
-            <h3>EEG Foundation Models</h3>
-            <p class="work-role">Research Collaborator</p>
+            <h3>LLM Reasoning and Post-Training</h3>
+            <p class="work-role">UC Berkeley · CS 294-288 · Advised by Prof. Sewon Min</p>
             <p>
-              Building dataset discovery, metadata harmonization, deduplication, preprocessing, normalization,
-              and cross-dataset evaluation pipelines for 500+ EEG datasets. The research explores channel-aware
-              tokenization and temporal-spatial representations robust to subjects, tasks, sampling rates, and electrode layouts.
+              Built a Qwen2.5-1.5B supervised fine-tuning pipeline with exact token and update matching,
+              comparing problem coverage and multiple solutions across 18 training runs and two data draws
+              on 1,319 GSM8K evaluation questions. No policy consistently dominated across draws.
+              In a single-seed OLMo-2-1B pilot at a fixed training dose, increasing training questions from
+              400 to 3,200 improved GSM8K accuracy from 38.59% to 49.58%.
             </p>
           </div>
         </article>
 
         <article class="work-item">
-          <div class="work-meta"><span>2026–Now</span><span class="status product">Open Source</span></div>
+          <div class="work-meta"><span>Jun 2026–Present</span><span class="status ongoing">Ongoing</span></div>
+          <div class="work-content">
+            <h3>EEG Foundation Models</h3>
+            <p class="work-role">Remote Research Collaborator · Chenyu You Group, Stony Brook University</p>
+            <p>
+              Developing deduplicated EEG/fMRI inventories and harmonized preprocessing for heterogeneous
+              electrode layouts and sampling rates. Exploring channel-aware tokenization and spatiotemporal
+              modeling for cross-subject and cross-dataset EEG pretraining.
+            </p>
+          </div>
+        </article>
+
+        <article class="work-item">
+          <div class="work-meta"><span>Mar 2026–Present</span><span class="status product">Open Source</span></div>
           <div class="work-content">
             <h3>LiftCut Tracker</h3>
-            <p class="work-role">Project Developer</p>
+            <p class="work-role">Agent Engineering and Post-Training</p>
             <p>
-              A full-stack fitness and fat-loss platform for training, nutrition, and body trends, with guest-to-account
-              migration and structured AI plan generation. LiftCut-Coach, a Qwen2.5-14B-Instruct LoRA adapter,
-              reached 100% final schema pass and 99.66% constraint pass on 293 held-out cases.
+              A full-stack fitness platform and testbed for agent engineering. Ran Qwen3-4B QLoRA ablations
+              with matched supervision in a tool-use environment, with temporal memory, confirmation gates,
+              and offline trace replay. Fine-tuned Qwen3-0.6B on 4,000 synthetic parser examples and evaluated
+              1,060 cases, achieving 75.0% exact match on 500 held-out-template cases and auditing Q4 quantization failures.
             </p>
             <div class="item-links">
               <a href="https://www.liftcuttracker.com/" target="_blank" rel="noopener">Live site</a>
@@ -209,7 +245,7 @@
   <footer>
     <div class="container footer-inner">
       <p>© <span id="current-year">2026</span> Zhice Tang</p>
-      <p>Built for clarity, kept intentionally simple.</p>
+      <p>Last updated November 13, 2026</p>
     </div>
   </footer>
 
