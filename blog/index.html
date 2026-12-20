@@ -12,6 +12,13 @@
     const preferredTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
     document.documentElement.dataset.theme = savedTheme || preferredTheme;
   </script>
+  <style>
+    [data-blog-language][hidden], #blog-language[hidden] { display: none !important; }
+    #blog-language { display: inline-flex; flex-wrap: wrap; gap: .5rem; margin-top: .65rem; }
+    #blog-language button { font: inherit; color: inherit; background: transparent; border: 1px solid currentColor; border-radius: .4rem; padding: .2rem .65rem; cursor: pointer; }
+    #blog-language button[aria-pressed="true"] { font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+    .wechat-entry + .wechat-entry { margin-top: .6rem; }
+  </style>
 </head>
 <body data-page="blog">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -38,18 +45,27 @@
 
   <main class="container" id="main-content">
     <header class="blog-header">
-      <p class="role">Notes &amp; writing</p>
-      <h1>Blog</h1>
-      <p>Research notes, project write-ups, and ideas in progress. The first post is coming soon.</p>
+      <h1 data-blog-language="en" lang="en">Blog</h1><h1 data-blog-language="zh" lang="zh-Hans" hidden>博客</h1>
+      <p data-blog-language="en" lang="en">Research notes, project write-ups, and things I learn along the way.</p><p data-blog-language="zh" lang="zh-Hans" hidden>科研笔记、项目记录和一路上的所思所学。</p>
+      <div id="blog-language" role="group" aria-label="Blog language · 博客语言" hidden>
+      <button type="button" data-set-blog-language="en" lang="en" aria-pressed="true">English</button>
+      <button type="button" data-set-blog-language="zh" lang="zh-Hans" aria-pressed="false">中文</button>
+    </div>
     </header>
 
-    <section class="blog-list" aria-label="Blog posts">
-      <div id="all-posts" class="posts-list" aria-live="polite">
-        <div class="empty-state">
-          <p>No posts yet.</p>
-          <span>This page is ready for future writing.</span>
-        </div>
+    <section class="blog-list" id="wechat-posts">
+      <h2 data-blog-language="en" lang="en">WeChat articles</h2><h2 data-blog-language="zh" lang="zh-Hans" hidden>公众号文章</h2>
+      <div class="posts-list">
+      <article class="wechat-entry"><div>
+        <h3><a href="https://mp.weixin.qq.com/s/KuY2gugdcElr9qAhtO20fg" target="_blank" rel="noopener"><span data-blog-language="en" lang="en">WeChat article 1</span><span data-blog-language="zh" lang="zh-Hans" hidden>公众号文章 1</span></a></h3>
+        <p data-blog-language="en" lang="en">Original in Chinese · opens on WeChat</p><p data-blog-language="zh" lang="zh-Hans" hidden>中文原文 · 打开微信阅读</p>
+      </div></article>
+      <article class="wechat-entry"><div>
+        <h3><a href="https://mp.weixin.qq.com/s/tAp44TBd5BSdVTt-FowULA" target="_blank" rel="noopener"><span data-blog-language="en" lang="en">WeChat article 2</span><span data-blog-language="zh" lang="zh-Hans" hidden>公众号文章 2</span></a></h3>
+        <p data-blog-language="en" lang="en">Original in Chinese · opens on WeChat</p><p data-blog-language="zh" lang="zh-Hans" hidden>中文原文 · 打开微信阅读</p>
+      </div></article>
       </div>
+      <div id="all-posts" class="posts-list" aria-live="polite"></div>
     </section>
   </main>
 
@@ -61,5 +77,26 @@
   </footer>
 
   <script src="../script.js?v=20260826-1"></script>
+  <script>
+  (() => {
+    const group = document.getElementById("blog-language");
+    const buttons = group.querySelectorAll("[data-set-blog-language]");
+    const strings = document.querySelectorAll("[data-blog-language]");
+    const key = "townzc-blog-language";
+    const localize = (value) => {
+      const lang = value === "zh" ? "zh" : "en";
+      strings.forEach((node) => { node.hidden = node.dataset.blogLanguage !== lang; });
+      buttons.forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.setBlogLanguage === lang)));
+      document.title = lang === "zh" ? "博客 · Zhice Tang" : "Blog · Zhice Tang";
+      try { localStorage.setItem(key, lang); } catch {}
+    };
+    const param = new URLSearchParams(location.search).get("lang");
+    let saved;
+    try { saved = localStorage.getItem(key); } catch {}
+    localize(param === "zh" || param === "en" ? param : saved);
+    buttons.forEach((button) => button.addEventListener("click", () => localize(button.dataset.setBlogLanguage)));
+    group.hidden = false;
+  })();
+  </script>
 </body>
 </html>
